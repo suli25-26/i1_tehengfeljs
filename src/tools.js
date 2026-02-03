@@ -1,3 +1,7 @@
+/*
+Refaktorálva: 2026-02-03, Csendes Dóra, I-N
+*/
+
 function calcSurface(radius, height) {
     if(radius > 10000000 || height > 10000000) {
         throw new Error("Hiba! Túl nagy szám!")

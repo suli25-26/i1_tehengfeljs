@@ -1,5 +1,15 @@
+/*
+* File: calc.spec.js
+* Author: Csendes Dóra
+* Copyright: 2026, Csendes Dóra
+* Group: Szoft I-N
+* Date: 2026-02-03
+* Github: https://github.com/csendes12345/
+* Licenc: MIT
+*/
+
 import { expect } from "chai";
-import { calcSurface, isGoodInput } from "../src/tools.js";
+import { calcSurface } from "../src/tools.js";
 import assert from 'assert'
 
 describe('calcSurface() függvény', () => {

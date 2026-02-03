@@ -1,3 +1,6 @@
+/*
+Refaktorálva: 2026-02-03, Csendes Dóra, I-N
+*/
 import { calcSurface, isGoodInput } from "./tools.js";
 
 const doc = {
