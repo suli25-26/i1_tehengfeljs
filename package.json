@@ -4,11 +4,12 @@
     "test": "mocha"
   },
   "devDependencies": {
+    "chai": "^6.2.2",
     "lite-server": "^2.6.1",
     "mocha": "^11.7.5"
   },
   "dependencies": {
     "bootstrap": "^5.2.3"
   },
-  "type":"module"
+  "type": "module"
 }
